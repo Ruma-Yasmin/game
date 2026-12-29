@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Number Guessing Game</title>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <section id="headerPart">
+    <div class="container">
+      <div class="header">
+        <img class="logo" src="./img/logo.png" alt="Game Logo">
+      </div>
+    </div>
+  </section>
+
+  <!-- Game -->
+  <section id="welcomePart">
+    <div class="container">
+      <div class="welcome">
+        <div class="card">
+
+          <!-- Player One Name -->
+          <div class="screen-box" id="playerOneName">
+            <div class="welcome-heading">
+              <h1>RY UNIVERSE CALLS...</h1>
+              <p>THE UNKNOWN AWAITS.</p>
+            </div>
+
+            <div class="player-input">
+              <input type="text" id="playerOneNameInput" placeholder="ENTER YOUR NAME">
+
+              <p class="error" id="playerOneNameError" hidden>
+                Player Not Detected!
+              </p>
+
+              <div class="btn-wrap">
+                <button type="button" id="playerOneNameBtn">
+                  START MISSION
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Player One Number -->
+          <div class="screen-box" id="playerOneNumber" hidden>
+            <div class="welcome-heading">
+              <h1 id="playerOneNumHeading"></h1>
+              <p>Enter Your Secret Number</p>
+            </div>
+
+            <div class="player-input">
+              <input type="number" id="playerOneNumInput" placeholder="SECRET NUMBER">
+
+              <p class="error" id="playerOneNumError" hidden>
+                Please Enter a Number!
+              </p>
+
+              <div class="btn-wrap">
+                <button type="button" id="playerOneNumBtn">
+                  LOCK NUMBER
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Player Two Name -->
+          <div class="screen-box" id="playerTwoName" hidden>
+            <div class="welcome-heading">
+              <h1>Player Two</h1>
+              <p>Enter Your Name</p>
+            </div>
+
+            <div class="player-input">
+              <input type="text" id="playerTwoNameInput" placeholder="ENTER YOUR NAME">
+
+              <p class="error" id="playerTwoNameError" hidden>
+                Player Not Detected!
+              </p>
+
+              <div class="btn-wrap">
+                <button type="button" id="playerTwoNameBtn">
+                  JOIN MISSION
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Player Two Number -->
+          <div class="screen-box" id="playerTwoNumber" hidden>
+            <div class="welcome-heading">
+              <h1 id="playerTwoNumHeading"></h1>
+              <p>Guess The Number</p>
+            </div>
+
+            <div class="player-input">
+              <input type="number" id="playerTwoNumInput" placeholder="GUESS THE NUMBER">
+
+              <p class="error" id="playerTwoNumError" hidden>
+                Please Enter a Number!
+              </p>
+
+              <div class="btn-wrap">
+                <button type="button" id="playerTwoNumBtn">
+                  GUESS NOW
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Result -->
+          <div class="screen-box result" id="result" hidden>
+            <div class="welcome-heading">
+              <h1 id="resultHeading">You Win</h1>
+              <p id="resultText"></p>
+            </div>
+
+            
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JavaScript -->
+  <script src="./js/script.js"></script>
+
+</body>
+</html>
